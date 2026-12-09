@@ -1,6 +1,9 @@
 function add(a, b) {
     console.log("Question 2 Changes Devloper 2");
 
+    console.log("Question 2");
+
+
     let result = a + b;
 
     console.log("Result:", result);
