@@ -5,5 +5,6 @@ function add(a, b) {
 
     console.log("Result:", result);
    Console.log("Ansh");
+   console.log("arjun");
     return result;
 }
